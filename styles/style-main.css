@@ -53,15 +53,38 @@ to a container containing cards like items */
     justify-content: space-between;
 	overflow-x: scroll;
 
-	/* hiding the scrollbar */
-	scrollbar-width: none;
-	-ms-overflow-style: none;
-
 }
 
-/* for hiding the scrollbar in the chrome web browser using the pseudo element selector */
-.ul-poster-cards::-webkit-scrollbar {
-    display: none;
+/* for styling the scrollbar in the chrome web browser using the pseudo element selector */
+::-webkit-scrollbar {
+	opacity: 1;
+    width: 18px;
+	height: 15px;
+}
+
+body::-webkit-scrollbar-track {
+	background-color: var(--netflix-red); 
+	border-radius: 7px; 
+	margin-block: 0.5rem;
+}
+
+body::-webkit-scrollbar-thumb {
+    background: linear-gradient(black, white); 
+	border-radius: 7px; 
+}
+
+
+.ul-poster-cards::-webkit-scrollbar-track {
+    background-color: rgba(43, 43, 43, 0.521); 
+}
+
+.ul-poster-cards::-webkit-scrollbar-thumb {
+    background-color: rgba(80, 80, 80, 0.521);  
+	border-radius: 10px;
+}
+
+.ul-poster-cards::-webkit-scrollbar-thumb:hover {
+    background-color: rgba(80, 80, 80, 0.978);  
 }
 
 .poster-card {
